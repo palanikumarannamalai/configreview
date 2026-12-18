@@ -1,25 +1,31 @@
 # Roadmap
 
-Updated 26 September 2026. These are priorities, not promised release dates.
+Updated 18 December 2026. These are priorities, not promised release dates.
 
 ## Available in the test release
 
 - Browser-based Microsoft sign-in and tenant-bound hosted assessments.
 - Entra, Intune, SharePoint/OneDrive and limited Teams collection through Graph.
-- Separate Azure and Exchange connectors; public mail DNS collection.
+- Separate Azure connector and public mail DNS collection. Exchange Online assessment is
+  available in the local edition; it is not enabled in the hosted service.
 - Evidence-based findings, coverage, guidance and report export.
 - Local and static browser editions, with fictional sample environments.
 
 ## Before promoting the hosted release for wider use
 
-1. Complete live tenant validation of the new Azure and Exchange connectors, including
-   consent failures, limited roles, missing licences and partial collection.
+1. Validate supported hosted connectors and local collection paths in authorised test
+   environments, including consent failures, limited roles, missing licences and partial
+   collection. Implementation and fictional-fixture tests do not establish live coverage.
 2. Check observed results against portal configuration and current Microsoft guidance.
 3. Keep collection limitations visible and distinguish untested data from passing checks.
 4. Expand automated accessibility and browser regression coverage.
 5. Review deployment documentation, dependency updates and release packaging.
 
 ## Community contributions wanted
+
+Start with the [fictional-data review guide](COMMUNITY-REVIEW.md). It describes a concrete
+review task, observable outputs and a privacy-preserving feedback format; no real tenant
+is needed. Independent review and feedback remain wanted, not completed validation claims.
 
 - Reproducible defects using fictional fixtures.
 - Documented control corrections with authoritative references and tests.

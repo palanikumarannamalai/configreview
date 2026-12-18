@@ -19,12 +19,16 @@ relying on them.
 - [About the project and author](https://www.palanikumar.net/tools/configreview)
 - [Contribute](CONTRIBUTING.md) · [Roadmap](docs/ROADMAP.md) · [Changes](CHANGELOG.md)
 
+**First time reviewing the project?** Start with the [fictional-data review guide](docs/COMMUNITY-REVIEW.md).
+It runs the assessment pipeline without tenant sign-in, consent or a web-interface build:
+`npm ci`, then `npm run demo:offline`.
+
 ## Choose how to use it
 
 | Mode | Where assessment data is processed | Getting started |
 |---|---|---|
 | Online app | Hosted service; results retained 30 days and audit events 90 days | Sign in with Microsoft at configreview.apps.palanikumar.net; grant the required tenant consent |
-| Static browser edition | Your browser tab; no assessment API | [Explore fictional samples](https://www.palanikumar.net/tools/configreview/app/) — this is the older browser edition |
+| Static browser edition | Your browser tab; no assessment API | Older source edition; see [build instructions](docs/HOSTED-BROWSER-MODE.md). For a current local sample assessment, use `npm run demo:offline` |
 | Local application / CLI | Your machine; you manage evidence and results | Build from source below; use the PowerShell collector for local evidence |
 
 ## Online coverage
