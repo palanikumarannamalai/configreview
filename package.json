@@ -29,6 +29,7 @@
     "start": "npm run start -w @adminsecops/api",
     "cli": "node apps/cli/dist/main.js",
     "demo": "npm run build && tsx scripts/demo.ts",
+    "demo:offline": "npm run build:packages && tsx scripts/demo.ts",
     "scan:secrets": "tsx scripts/scan-secrets.ts",
     "audit:deps": "npm audit --omit=dev",
     "verify": "npm run lint && npm run typecheck && npm run test && npm run build && npm run scan:secrets",
